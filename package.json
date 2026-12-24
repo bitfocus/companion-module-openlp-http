@@ -1,20 +1,13 @@
 {
 	"name": "openlp-http",
-	"version": "0.1.7",
-	"description": "OpenLP integration for Companion",
-	"manufacturer": "OpenLP",
-	"product": "HTTP API",
-	"shortname": "openlp",
-	"main": "index.js",
+	"version": "1.0.0",
+	"main": "src/main.js",
+	"type": "module",
 	"scripts": {
+		"format": "prettier -w .",
 		"package": "companion-module-build",
-		"test": "echo \"Error: no test specified\" && exit 1"
+		"test": "node --test"
 	},
-	"keywords": [
-		"Presentation",
-		"Songs",
-		"Lyrics"
-	],
 	"author": "Daniel Lang <ldaniell14260@gmail.com>",
 	"license": "MIT",
 	"homepage": "https://github.com/bitfocus/companion-module-openlp-http#readme",
@@ -25,9 +18,17 @@
 		"type": "git",
 		"url": "git+https://github.com/bitfocus/companion-module-openlp-http.git"
 	},
-	"api_version": "1.0.0",
+	"engines": {
+		"node": "^26",
+		"yarn": "^4"
+	},
 	"dependencies": {
-		"@companion-module/base": "^1.13.2",
-		"ws": "^8.16.0"
-	}
+		"@companion-module/base": "~2.2.2"
+	},
+	"devDependencies": {
+		"@companion-module/tools": "^3.2.2",
+		"prettier": "^3.9.9"
+	},
+	"prettier": "@companion-module/tools/.prettierrc.json",
+	"packageManager": "yarn@4.18.1"
 }

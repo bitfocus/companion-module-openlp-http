@@ -1,0 +1,73 @@
+export function getConfigFields() {
+	return [
+		{
+			type: 'dropdown',
+			id: 'version',
+			label: 'OpenLP version',
+			width: 4,
+			default: 'v2',
+			choices: [
+				{ id: 'v3', label: '3.x' },
+				{ id: 'v2', label: '2.4' },
+			],
+		},
+		{
+			type: 'textinput',
+			id: 'ip',
+			label: 'Address of OpenLP',
+			width: 8,
+			default: '127.0.0.1',
+			minLength: 1,
+		},
+		{
+			type: 'number',
+			id: 'port',
+			label: 'Port',
+			width: 4,
+			default: 4316,
+			min: 1,
+			max: 65535,
+			isVisibleExpression: `$(options:version) == 'v2'`,
+		},
+		{
+			type: 'textinput',
+			id: 'username',
+			label: 'Username',
+			description: 'Only needed if OpenLP requires a login',
+			width: 6,
+		},
+		{
+			type: 'secret-text',
+			id: 'password',
+			label: 'Password',
+			width: 6,
+		},
+		{
+			type: 'number',
+			id: 'serviceItemLimit',
+			label: 'Service item variables',
+			description: 'Number of si_# variables',
+			width: 4,
+			default: 7,
+			min: 0,
+			max: 50,
+		},
+		{
+			type: 'number',
+			id: 'slideItemLimit',
+			label: 'Slide variables',
+			description: 'Number of slide_# and slide_tag_# variables',
+			width: 4,
+			default: 12,
+			min: 0,
+			max: 50,
+		},
+		{
+			type: 'textinput',
+			id: 'serviceItemEmptyText',
+			label: 'Text for unused variables',
+			width: 4,
+			default: '-',
+		},
+	]
+}
