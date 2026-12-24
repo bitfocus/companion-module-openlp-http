@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "openlp-http",
+	"name": "openlp-http",
+	"shortname": "openlp",
+	"description": "OpenLP integration for Companion",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-openlp-http.git",
+	"bugs": "https://github.com/bitfocus/companion-module-openlp-http/issues",
+	"maintainers": [
+		{
+			"name": "Daniel Lang",
+			"email": "ldaniell14260@gmail.com"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "OpenLP",
+	"products": ["OpenLP 2.4", "OpenLP 3"],
+	"keywords": ["Presentation", "Songs", "Lyrics"]
+}
